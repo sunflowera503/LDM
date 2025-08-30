@@ -1,0 +1,7 @@
+transformers==4.53.0
+numpy==2.0.1
+seqeval==1.2.2
+sympy==1.13.3
+tqdm==4.67.1
+scikit-learn==1.6.1
+nltk==3.9.1
